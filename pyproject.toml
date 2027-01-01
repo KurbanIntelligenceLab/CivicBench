@@ -8,8 +8,8 @@ version = "0.1.1"
 description = "Load CivicBench and attack your own video detector with the benchmark's protocol (PGD, APGD and Square on the 8-bit grid)."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"            # SPDX expression (PEP 639); it replaces the License classifier, which setuptools now rejects alongside it
-license-files = ["LICENSE", "NOTICE"]
+license = "MIT"            # SPDX expression (PEP 639); it replaces the License classifier, which setuptools now rejects alongside it
+license-files = ["LICENSE"]
 authors = [
     { name = "Mert Onur Cakiroglu" },
     { name = "Elham Buxton" },

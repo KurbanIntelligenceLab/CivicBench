@@ -5,7 +5,7 @@ PGD, APGD and the Square attack at budgets of a few gray levels, every candidate
 rounding to 8 bits. One call gives the columns of the paper's CivicBench table: clean AUC and TPR,
 TPR under evasion and the false-alarm rate after framing at each budget.
 
-License: Apache-2.0 (see `LICENSE` and `NOTICE`).
+License: MIT (see `LICENSE`).
 
 ## Install
 

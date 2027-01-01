@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CivicBench, please cite the paper below."
 title: "CivicBench"
 type: software
-license: Apache-2.0
+license: MIT
 repository-code: "https://github.com/KurbanIntelligenceLab/CivicBench"
 authors: &authors
   - family-names: Cakiroglu

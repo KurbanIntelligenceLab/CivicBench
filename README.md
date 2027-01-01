@@ -25,7 +25,7 @@
   <a href="https://arxiv.org/abs/2611.29766"><img alt="Paper" src="https://img.shields.io/badge/arXiv-2611.29766-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/datasets/kurbanintelligencelab/CivicBench"><img alt="Dataset" src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
   <a href="https://pypi.org/project/civicbench/"><img alt="PyPI" src="https://img.shields.io/badge/pip%20install-civicbench-3775A9?style=flat-square&logo=pypi&logoColor=white"></a>
-  <a href="https://github.com/KurbanIntelligenceLab/CivicBench/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Apache%202.0-0A7BBB?style=flat-square"></a>
+  <a href="https://github.com/KurbanIntelligenceLab/CivicBench/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-0A7BBB?style=flat-square"></a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
 </p>
 
@@ -179,8 +179,11 @@ through the contact on the dataset card and we will remove it.
 
 ## License
 
-The code is released under the [Apache License 2.0](https://github.com/KurbanIntelligenceLab/CivicBench/blob/main/LICENSE). The data follow the licenses in the table above and on
+The code is released under the [MIT License](https://github.com/KurbanIntelligenceLab/CivicBench/blob/main/LICENSE). The data follow the licenses in the table above and on
 each dataset card. Generated clips also follow the terms of the generator that rendered them.
+
+The images in `docs/assets` are not part of the code license where they show clips. The banner shows generated frames. The
+real clip in the figure above is a U.S. Department of State press briefing (public domain).
 
 ## Acknowledgements
 

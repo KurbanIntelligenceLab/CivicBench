@@ -237,7 +237,7 @@ It is not meant to decide on its own whether a real person's footage is genuine.
 
 ## License
 
-The code is released under the [Apache License 2.0](../LICENSE).
+The code is released under the [MIT License](../LICENSE).
 
 The weights are derived from Delta-CLIP by Wang et al., released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Redistribution requires crediting that work (citation
